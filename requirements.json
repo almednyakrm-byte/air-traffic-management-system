@@ -1,0 +1,42 @@
+{
+  "project_name": "نظام إدارة الملاحة الجوية (التحليل، الإشارات، الإبلاغ)",
+  "project_type": "air_traffic_control_system",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "aircraft",
+    "airports",
+    "flight_plans"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "aircraft_list",
+    "airport_list",
+    "flight_plan_list",
+    "aircraft_details",
+    "airport_details",
+    "flight_plan_details"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "aircraft_list",
+      "airport_list",
+      "flight_plan_list"
+    ],
+    "admin": [
+      "index",
+      "aircraft_list",
+      "airport_list",
+      "flight_plan_list",
+      "aircraft_details",
+      "airport_details",
+      "flight_plan_details"
+    ]
+  }
+}
